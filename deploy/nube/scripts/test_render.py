@@ -18,7 +18,7 @@ class PruebasNube(unittest.TestCase):
                 job = (ruta / 'job.yaml').read_text()
                 self.assertIn(f'replicas: {n}', despliegue)
                 self.assertIn(t, despliegue)
-                self.assertEqual(job.count(d), 2)
+                self.assertEqual(job.count(d), 3)
                 self.assertIn(f'name: despachador-gh-123-1-r{n}', job)
                 self.assertIn(f'value: "{n}"', job)
                 self.assertIn('value: "gke"', job)
