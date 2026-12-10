@@ -85,6 +85,7 @@ jobs:
           project_id: ${{ vars.GCP_PROJECT }}
           cluster_name: ${{ vars.GKE_CLUSTER }}
           location: ${{ vars.GKE_ZONE }}
+          use_dns_based_endpoint: true
       - name: Aplicar manifiestos y medir 1 y 3 réplicas
         run: bash deploy/nube/scripts/desplegar.sh
       - name: Guardar evidencias y CSV
