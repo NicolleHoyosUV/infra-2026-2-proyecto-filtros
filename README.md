@@ -5,13 +5,12 @@ despachador que reparte el lote entre varios trabajadores.
 
 ## Integrantes
 
-| Nombre completo | Código | Correo institucional |
-|---|---|---|
-| Karen Vanessa Gomez Corrales | 2459501 |karen.vanessa.gomez@correounivalle.edu.co  |
-| Manuel Jesus Rosero |  |  rosero.manuel@correounivalle.edu.co|
-| Santiago Torres Rojas | 2380301 | santiago.torres.rojas@correounivalle.edu.co |
-| Nicolle Camila Hoyos Puin | 2380608 | nicolle.hoyos@correounivalle.edu.co |
-
+| Nombre completo              | Código | Correo institucional                        |
+| ---------------------------- | ------- | ------------------------------------------- |
+| Karen Vanessa Gomez Corrales | 2459501 | karen.vanessa.gomez@correounivalle.edu.co   |
+| Manuel Jesus Rosero          | 2176007 | rosero.manuel@correounivalle.edu.co         |
+| Santiago Torres Rojas        | 2380301 | santiago.torres.rojas@correounivalle.edu.co |
+| Nicolle Camila Hoyos Puin    | 2380608 | nicolle.hoyos@correounivalle.edu.co         |
 
 El informe está en [`docs/`](docs/).
 
@@ -133,7 +132,6 @@ De ellas depende que la comparación byte a byte signifique algo.
 3. **Las reducciones son sobre enteros.** El histograma acumula contadores
    enteros y Otsu trabaja sobre el histograma, así que el resultado no depende
    del orden en que los hilos acumulen.
-   
 
 ## Levantar el servicio local (Docker Compose)
 
