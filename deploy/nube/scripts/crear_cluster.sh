@@ -8,5 +8,5 @@ echo "Se creará un clúster facturable $CLUSTER en $PROJECT_ID/$ZONE. Revisa cr
 read -r -p 'Escribe CREAR para confirmar: ' confirmacion
 [[ "$confirmacion" == CREAR ]] || exit 1
 gcloud container clusters create "$CLUSTER" --project="$PROJECT_ID" --zone="$ZONE" --service-account="$NODE_SA" --flags-file=deploy/nube/scripts/cluster-flags.yaml
-gcloud container clusters get-credentials "$CLUSTER" --project="$PROJECT_ID" --zone="$ZONE"
+gcloud container clusters get-credentials "$CLUSTER" --project="$PROJECT_ID" --zone="$ZONE" --dns-endpoint
 kubectl get nodes -o wide

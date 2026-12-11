@@ -9,7 +9,7 @@ echo "Se borrará únicamente el clúster $PROJECT_ID/$ZONE/$CLUSTER y su namesp
 read -r -p 'Escribe ELIMINAR para confirmar: ' confirmacion
 [[ "$confirmacion" == ELIMINAR ]] || exit 1
 {
-  gcloud container clusters get-credentials "$CLUSTER" --project="$PROJECT_ID" --zone="$ZONE"
+  gcloud container clusters get-credentials "$CLUSTER" --project="$PROJECT_ID" --zone="$ZONE" --dns-endpoint
   kubectl get pvc -n filtros -o wide
   kubectl delete namespace filtros --ignore-not-found --timeout=300s
   kubectl get pv
