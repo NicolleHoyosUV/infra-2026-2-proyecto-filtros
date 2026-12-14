@@ -642,9 +642,10 @@ Se comprueba el resultado consultando los clústeres y los discos restantes, y s
 ![1797103725286](image/03-despliegue/1797103725286.png)
 
 | Concepto | Valor |
-|---|---|
-| Gasto del proyecto según el tablero de facturación | $3.50 |
-| Créditos aplicados | $6.54 |
+|---|---:|
+| Gasto total de los recursos | $6.54 |
+| Ahorros aplicados | $6.54 |
+| Costo final | $0.00 |
 | Fecha de consulta de facturación | 12/12/2026 |
 
 La eliminación se verifica con `gcloud container clusters list --project="$PROJECT_ID"`, comprobando que `filtros-gke` ya no figura en la lista. El gasto se toma del tablero de facturación del proyecto, no de una estimación a partir de la tarifa del nodo.
