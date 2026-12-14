@@ -42,5 +42,7 @@ services:
       - ../../datos:/datos
       - ../../mediciones:/mediciones
     depends_on:
+      preparar:
+        condition: service_completed_successfully
       trabajador:
         condition: service_healthy
